@@ -18,6 +18,7 @@
 
 
 % Choose the language
+\usepackage[english,french]{babel}
 \frenchsetup{StandardItemLabels=true}
 
 
@@ -80,7 +81,18 @@
 \colletrue
 \normaltrue
 \proftrue
-%\proffalse
+
+
+
+%
+%%%%%%%%%
+\renewcommand{\repExo}{\repRel/PSI_ExercicesCompetences/DYN/DYN-05-Methode}
+\renewcommand{\nomExo}{06_TR}
+
+\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
+\input{\repExo/\nomExo/\nomExo.tex}
+%%%%%%%%%%
+\cleardoublepage
 
 
 %
@@ -102,36 +114,36 @@
 %%%%%%%%%%
 
 \cleardoublepage
-
-%%%%%%%%%
-\renewcommand{\repExo}{\repRel/PSI_ExercicesCompetences/DYN/DYN-05-Methode}
-\renewcommand{\nomExo}{04_RR}
-
-\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
-\input{\repExo/\nomExo/\nomExo.tex}
+%
 %%%%%%%%%%
-\cleardoublepage
+%\renewcommand{\repExo}{\repRel/PSI_ExercicesCompetences/DYN/DYN-05-Methode}
+%\renewcommand{\nomExo}{04_RR}
+%
+%\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
+%\input{\repExo/\nomExo/\nomExo.tex}
+%%%%%%%%%%%
+%\cleardoublepage
 
 %%%%%%%%%
 \renewcommand{\repExo}{\repRel/PSI_ExercicesCompetences/DYN/DYN-05-Methode}
-\renewcommand{\nomExo}{07_RR3D}
-
-\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
-\input{\repExo/\nomExo/\nomExo.tex}
-%%%%%%%%%%
-
-\cleardoublepage
-
-%%%%%%%%%
-\renewcommand{\repExo}{\repRel/PSI_ExercicesCompetences/DYN/DYN-05-Methode}
-\renewcommand{\nomExo}{09_RT_RSG}
+\renewcommand{\nomExo}{08_RR3D}
 
 \graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
 \input{\repExo/\nomExo/\nomExo.tex}
 %%%%%%%%%%
 
-
 \cleardoublepage
+
+%%%%%%%%%%
+%\renewcommand{\repExo}{\repRel/PSI_ExercicesCompetences/DYN/DYN-05-Methode}
+%\renewcommand{\nomExo}{09_RT_RSG}
+%
+%\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
+%\input{\repExo/\nomExo/\nomExo.tex}
+%%%%%%%%%%%
+%
+%
+%\cleardoublepage
 
 %%%%%%%%%
 \renewcommand{\repExo}{\repRel/PSI_ExercicesCompetences/DYN/DYN-05-Methode}
@@ -139,21 +151,21 @@
 
 \graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
 \input{\repExo/\nomExo/\nomExo.tex}
+%%%%%%%%%%%
+%\end{document}
+%
+%\cleardoublepage
+%
 %%%%%%%%%%
-\end{document}
-
-\cleardoublepage
-
-%%%%%%%%%
-\renewcommand{\repExo}{\repRel/PSI_Cy_04_ModelisationDynamique/Chapitre_02_TorseursCinetiquesDynamiques/}
-\renewcommand{\nomExo}{Cy_04_02_Colle_PFD_02_MesureInertie}
-
-\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
-\input{\repExo/\nomExo/\nomExo.tex}
-%%%%%%%%%%
-
-\cleardoublepage
-
+%\renewcommand{\repExo}{\repRel/PSI_Cy_04_ModelisationDynamique/Chapitre_02_TorseursCinetiquesDynamiques/}
+%\renewcommand{\nomExo}{Cy_04_02_Colle_PFD_02_MesureInertie}
+%
+%\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
+%\input{\repExo/\nomExo/\nomExo.tex}
+%%%%%%%%%%%
+%
+%\cleardoublepage
+%
 
 %%%%%%%%%%
 %\renewcommand{\repExo}{\repRel/PSI_Cy_04_ModelisationDynamique/Chapitre_02_TorseursCinetiquesDynamiques/}
@@ -163,40 +175,52 @@
 %\input{\repExo/\nomExo/\nomExo.tex}
 %%%%%%%%%%%
 
-\cleardoublepage
-
-
-%%%%%%%%%
-\renewcommand{\repExo}{\repRel/PSI_Cy_04_ModelisationDynamique/Chapitre_02_TorseursCinetiquesDynamiques/}
-\renewcommand{\nomExo}{Cy_04_02_TD_02_Stabilisateur_PFD}
-
-\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
-\input{\repExo/\nomExo/\nomExo.tex}
-
-
-\cleardoublepage
-
+%\cleardoublepage
+%
 %%%%%%%%%%
-\normaltrue
-\difficilefalse
-\tdifficilefalse
-\renewcommand{\repExo}{\repRel/PSI_Cy_04_ModelisationDynamique/Chapitre_03_Methodologie/PFD_CO/}
-\renewcommand{\nomExo}{Cy_04_03_PFD_CO_TD_03_Gyrolock}
+%\renewcommand{\repExo}{\repRel/PSI_Cy_04_ModelisationDynamique/Chapitre_02_TorseursCinetiquesDynamiques/}
+%\renewcommand{\nomExo}{Cy_04_02_TD_02_Stabilisateur_PFD}
+%
+%\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
+%\input{\repExo/\nomExo/\nomExo.tex}
 
-\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
-\input{\repExo/\nomExo/\nomExo.tex}
-%%%%%%%%%%
+%
+%\cleardoublepage
+%%%%%%%%%%%
+%\normaltrue
+%\difficilefalse
+%\tdifficilefalse
+%\renewcommand{\repExo}{\repRel/PSI_Cy_04_ModelisationDynamique/Chapitre_03_Methodologie/PFD_CO/}
+%\renewcommand{\nomExo}{Cy_04_03_PFD_CO_TD_03_Gyrolock}
+%
+%\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
+%\input{\repExo/\nomExo/\nomExo.tex}
+%%%%%%%%%%%
+%
+%\cleardoublepage
+%%%%%%%%%%%
+%\normaltrue
+%\difficilefalse
+%\tdifficilefalse
+%\renewcommand{\repExo}{\repRel/PSI_Cy_04_ModelisationDynamique/Chapitre_03_Methodologie/PFD_CO/}
+%\renewcommand{\nomExo}{Cy_04_03_PFD_CO_TD_02_Gyrolock}
+%
+%\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
+%\input{\repExo/\nomExo/\nomExo.tex}
+%%%%%%%%%%%
 
-%%%%%%%%%%
-\normaltrue
-\difficilefalse
-\tdifficilefalse
-\renewcommand{\repExo}{\repRel/PSI_Cy_04_ModelisationDynamique/Chapitre_03_Methodologie/PFD_CO/}
-\renewcommand{\nomExo}{Cy_04_03_PFD_CO_TD_01_ExosqueletteAtalante}
 
-\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
-\input{\repExo/\nomExo/\nomExo.tex}
-%%%%%%%%%%
+
+%%%%%%%%%%%
+%\normaltrue
+%\difficilefalse
+%\tdifficilefalse
+%\renewcommand{\repExo}{\repRel/PSI_Cy_04_ModelisationDynamique/Chapitre_03_Methodologie/PFD_CO/}
+%\renewcommand{\nomExo}{Cy_04_03_PFD_CO_TD_01_ExosqueletteAtalante}
+%
+%\graphicspath{{\repRel/Style/png/}{\repExo/\nomExo/images/}}
+%\input{\repExo/\nomExo/\nomExo.tex}
+%%%%%%%%%%%
 
 
 

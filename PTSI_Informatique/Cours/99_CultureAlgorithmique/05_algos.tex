@@ -7,14 +7,29 @@
 
 %\setchapterimage{Fond_SLCI.png}
 \setchapterpreamble[u]{\margintoc}
-\chapter{Culture algorithmique}
+\chapter{Culture algorithmique}\label{chap:culture-algorithmique}
+
+\newcommand{\repCours}{\repRel/Informatique/Cours/05_02_Gloutons/Cours}
+%% ======= COURS ======= 
+\graphicspath{{\repStyle/png}{\repCours/images/}}
+\input{\repCours/Cours.tex}
+%% ===================== 
 
 
-\newcommand{\repCours}{\repRel/Informatique/Cours/05_01_Dichotomie/Cours}
+
+\renewcommand{\repCours}{\repRel/Informatique/Cours/05_01_Dichotomie/Cours}
 % ======= COURS ======= 
 \graphicspath{{\repStyle/png}{\repCours/images/}}
 \input{\repCours/Cours.tex}
 % ===================== 
+
+
+\renewcommand{\repCours}{\repRel/Informatique/Cours/02_tris_XP/}
+% ======= COURS ======= 
+\graphicspath{{\repStyle/png}{\repCours/images/}}
+\input{\repCours/02_tris.tex}
+% ===================== 
+
 
 \renewcommand{\repCours}{\repRel/Informatique/Cours/05_03_IntegrationNumerique/Cours}
 % ======= COURS ======= 
@@ -26,12 +41,6 @@
 %\setcounter{cptTD}{1}
 %
 
-
-\renewcommand{\repCours}{\repRel/Informatique/Cours/02_tris_XP/}
-% ======= COURS ======= 
-\graphicspath{{\repStyle/png}{\repCours/images/}}
-\input{\repCours/02_tris.tex}
-% ===================== 
 
 %
 %\setcounter{cptApplication}{1}
